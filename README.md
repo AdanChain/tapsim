@@ -6,7 +6,6 @@ primitives, aid in script debugging, and visualize the VM state as scripts are
 executed.
 
 ## Description
-Tapsim hooks into the [btcd](https://github.com/btcsuite/btcd) script execution
 engine to retrieve state at every step of script execution.
 
 The script execution is controlled using the left/right arrow keys.
@@ -107,9 +106,6 @@ for scripts using
 
 ## Contributing
 Contributions to Tapsim are welcomed. Please open a pull request or issue.
-
-## Acknowledgements
-This project is heavily inspired by the excellent [btcdeb](https://github.com/bitcoin-core/btcdeb).
 
 ## License
 Tapsim is licensed under the MIT License - see the LICENSE.md file for details.
